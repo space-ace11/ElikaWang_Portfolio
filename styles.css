@@ -2,8 +2,9 @@ body {
   background-color: #121212;
   color: #e5e7eb;
 }
-p {
-  border: 2 px #e5e7eb;
-  padding: 30 px;
-  margin: 50 px;
+.card {
+  border: 1 px solid #e5e7eb;
+  padding: 12 px;
+  margin: 0;
+  max-width: 320 px;
 }
