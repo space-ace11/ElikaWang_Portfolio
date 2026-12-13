@@ -5,9 +5,6 @@ I'm a first-year Engineering Student at the University of Washington, this is my
 ## Blender Adventures
 - photos
 
-## Propeller
-- June/July 2025
-- links/photos
+## [Propeller](propeller.html)
 
 ## [PCB Sound System](sound_system.html)
-- July 2024
