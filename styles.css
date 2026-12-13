@@ -6,4 +6,7 @@ h1 {
 }
 p {
   color: #e5e7eb;
+  border: 2 px #e5e7eb;
+  padding: 30 px;
+  margin: 50 px;
 }
