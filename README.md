@@ -9,6 +9,5 @@ I'm a first-year Engineering Student at the University of Washington, this is my
 - June/July 2025
 - links/photos
 
-## PCB Sound System
+## [PCB Sound System](sound_system.html)
 - July 2024
-- links/photos
