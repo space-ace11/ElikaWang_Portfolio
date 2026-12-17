@@ -1,7 +1,7 @@
 # Elika Wang
 portfolio / personal blog of stuff I've done that I think are cool
 
-## Blender Adventures
+## [Blender Adventures](blender.html)
 
 ## [Propeller](propeller.html)
 
