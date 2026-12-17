@@ -26,6 +26,3 @@ body {
   text-decoration: none;
   padding: 15 px;
 }
-.card__caption:hover {
-  text-decoration: underline;
-}
