@@ -1,18 +1,18 @@
 body {
   background-color: #121212;
-  font-size: 16 px;
+  font-size: 16px;
   color: #e5e7eb;
 }
 
 .cards {
   display: grid;
-  grid-template-columns: repeat (auto-fill, minmax (280 px, 1 fr));
-  gap: 50 px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 50px;
 }
 .card {
-  border: 2 px solid #e5e7eb;
-  padding: 15 px;
-  max-width: 320 px;
+  border: 2px solid #e5e7eb;
+  padding: 15px;
+  max-width: 320px;
 }
 .card__image {
   display: block;
@@ -20,10 +20,22 @@ body {
 .card__caption {
   line-height: 1.5;
   font-size: 1.5 rem;
-  padding: 15 px;
+  padding: 15px;
 }
 .card__link {
   font-size: 1.5 rem;
   color: #e5e7eb;
   text-decoration: none;
+}
+a.button {
+  display: block;
+  width: 100px;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease;
+}
+a.button:hover, a.button:focus {
+  transform: scale(1.06);
+  transform: translateX(-3px);
+  transform: translateY(3px);
 }
