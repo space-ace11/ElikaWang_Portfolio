@@ -10,11 +10,12 @@ body {
   gap: 50px;
 }
 .card {
-  border: 1.5px solid #e5e7eb;
+  border: 1px solid #e5e7eb;
   padding: 15px;
   max-width: 320px;
 }
 .card__image {
+  width: 100%;
   display: block;
 }
 .card__caption {
