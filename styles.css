@@ -27,7 +27,7 @@ body {
   color: #e5e7eb;
   text-decoration: none;
 }
-card:hover, card:focus {
+.card:hover, .card:focus {
   transform: scale(1.06);
   transform: translateX(-3px);
   transform: translateY(3px);
@@ -37,6 +37,8 @@ a.button {
   width: 100px;
   padding: 15px;
   border: 1px solid #e5e7eb;
+  color: #e5e7eb;
+  text-decoration: none;
   transition: transform 0.2s ease;
 }
 a.button:hover, a.button:focus {
