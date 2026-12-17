@@ -10,9 +10,8 @@ body {
   gap: 50 px;
 }
 .card {
-  border: 1 px solid #e5e7eb;
+  border: 2 px solid #e5e7eb;
   padding: 15 px;
-  margin: 16 px;
   max-width: 320 px;
 }
 .card__image {
