@@ -5,7 +5,7 @@ body {
 
 .cards {
   display: grid;
-  grid-template_columns: repeat (3, 1 fr);
+  grid-template_columns: repeat (auto-fill, minmax (280 px, 1 fr));
   gap: 50 px;
 }
 .card {
@@ -23,4 +23,11 @@ body {
   font_size: 0.9 em;
   color: #e5e7eb;
   padding: 15 px;
+}
+.card__link {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+.card__link:hover {
+  text-decoration: underline;
 }
