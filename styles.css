@@ -16,7 +16,6 @@ body {
   max-width: 320 px;
 }
 .card__image {
-  width: 300 px;
   display: block;
 }
 .card__caption {
