@@ -2,15 +2,26 @@ body {
   background-color: #121212;
   color: #e5e7eb;
 }
+
 .cards {
   display: grid;
   grid-template_columns: repeat (3, 1 fr);
-  gap: 50 px
+  gap: 50 px;
 }
 .card {
-  box-shadow: 0 0 3 px rgba (0, 0, 0, .1)
+  box-shadow: 0 0 3 px rgba (0, 0, 0, .1);
   border: 1 px solid #e5e7eb;
   padding: 12 px;
   margin: 0;
   max-width: 320 px;
+}
+.card__image {
+  width: 300 px;
+  display: block;
+}
+.card__caption {
+  line_height: 1.5;
+  font_size: 0.9 em;
+  color: #e5e7eb;
+  padding: 15 px;
 }
