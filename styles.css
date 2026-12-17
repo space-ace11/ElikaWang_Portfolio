@@ -23,9 +23,14 @@ body {
   padding: 15px;
 }
 .card__link {
-  font-size: 1.5 rem;
+  font-size: 3 rem;
   color: #e5e7eb;
   text-decoration: none;
+}
+card:hover, card:focus {
+  transform: scale(1.06);
+  transform: translateX(-3px);
+  transform: translateY(3px);
 }
 a.button {
   display: block;
