@@ -13,6 +13,7 @@ body {
 .card {
   border: 1px solid #e5e7eb;
   padding: 15px;
+  margin: 25px;
   max-width: 320px;
 }
 .card:hover, .card:focus {
