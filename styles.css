@@ -22,12 +22,9 @@ body {
   line_height: 1.5;
   font_size: 0.9 em;
   color: #e5e7eb;
+  text-decoration: none;
   padding: 15 px;
 }
-.card__link {
-  color: #e5e7eb;
-  text-decoration: none;
-}
-.card__link:hover {
+.card__caption:hover {
   text-decoration: underline;
 }
