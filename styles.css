@@ -44,5 +44,5 @@ a.button {
 a.button:hover, a.button:focus {
   transform: scale(1.06);
   transform: translateX(-3px);
-  transform: translateY(3px);
+  transform: translateY(-3px);
 }
