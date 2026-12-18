@@ -21,8 +21,9 @@ body {
   transform: translate(-2px,-2px) scale(1.02);
 }
 .card__image {
-  width: 100%;
   display: block;
+  width: 100%;
+  padding: 0px;
 }
 .card__caption {
   line-height: 1.5;
