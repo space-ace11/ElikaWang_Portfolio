@@ -31,6 +31,7 @@ body {
 .card__caption {
   line-height: 1.5;
   font-size: 1.25rem;
+  text-align: center;
   padding: 15px;
 }
 .card__link {
@@ -41,9 +42,9 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  /*z-index: 1;*/
 }
 
+/* button links */
 a.button {
   display: block;
   width: 100px;
