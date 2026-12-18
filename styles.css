@@ -13,7 +13,6 @@ body {
 
 .card {
   border: 1px solid #e5e7eb;
-  padding: 15px;
   margin: 25px;
   max-width: 320px;
 }
@@ -23,7 +22,6 @@ body {
 .card__image {
   display: block;
   width: 100%;
-  padding: 0px;
 }
 .card__caption {
   line-height: 1.5;
