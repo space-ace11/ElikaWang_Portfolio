@@ -15,6 +15,7 @@ body {
   border: 0.5px solid #e5e7eb;
   margin: 25px;
   max-width: 320px;
+  position: relative;
 }
 .card:hover, .card:focus {
   transform: translate(-2px,-2px) scale(1.02);
@@ -36,7 +37,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 1;
+  /*z-index: 1;*/
 }
 
 a.button {
