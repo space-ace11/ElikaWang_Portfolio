@@ -12,7 +12,7 @@ body {
 }
 
 .card {
-  border: 1px solid #e5e7eb;
+  border: 0.5px solid #e5e7eb;
   margin: 25px;
   max-width: 320px;
 }
@@ -31,6 +31,12 @@ body {
 .card__link {
   color: #e5e7eb;
   text-decoration: none;
+}
+.card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
 
 a.button {
