@@ -9,6 +9,13 @@ body {
   color: #e5e7eb;
 }
 
+/* sections */
+.section {
+  margin-top: 100px;
+  margin-bottom: 200px;
+}
+
+/* project cards */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
