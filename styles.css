@@ -51,6 +51,23 @@ body {
   inset: 0;
 }
 
+/* figures */
+.fig {
+  display: table;
+  margin: 20px;
+}
+.fig img {
+  display: block;
+  max-width: 100%; 
+  height: 200px;
+}
+.fig figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #5A5A5A;
+  text-align: center;
+}
+
 /* button links */
 a.button {
   display: block;
