@@ -64,6 +64,7 @@ h1, h2 {
 .fig {
   display: table;
   margin: 20px;
+  align-items: center;
   flex: 1;
 }
 .fig img {
