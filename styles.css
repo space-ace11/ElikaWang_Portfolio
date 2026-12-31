@@ -9,7 +9,7 @@ body {
   color: #e5e7eb;
 }
 
-h1 {
+h1, h2 {
   font-family: "Space Mono", monospace;
 }
 
