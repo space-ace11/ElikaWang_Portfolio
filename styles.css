@@ -63,14 +63,15 @@ h1, h2 {
   justify-content: flex-start;
 }
 .fig {
-  display: table;
-  margin: 20px;
+  flex: 1 1 calc(33.333% - 16px); 
+  flex-direction: column;
   align-items: center;
-  flex: 1;
+  margin: 20px;
 }
 .fig img {
   display: block;
   max-width: 100%; 
+  height: auto;
 }
 .fig figcaption {
   margin-top: 8px;
