@@ -5,6 +5,12 @@ body {
   background-color: #121212;
   
   font-size: 16px;
+  font-family: "Space Grotesk", monospace;
+  color: #e5e7eb;
+}
+
+h1 {
+  font-size: 16px;
   font-family: "Space Mono", monospace;
   color: #e5e7eb;
 }
