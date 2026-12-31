@@ -59,7 +59,6 @@ h1, h2 {
 .figtable {
   display: flex;
   gap: 16px;
-  justify-content: space-between;
 }
 .fig {
   display: table;
