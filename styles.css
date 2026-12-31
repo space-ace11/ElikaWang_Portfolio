@@ -56,9 +56,15 @@ h1, h2 {
 }
 
 /* figures */
+.figtable {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
 .fig {
   display: table;
   margin: 20px;
+  flex: 1;
 }
 .fig img {
   display: block;
