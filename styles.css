@@ -58,6 +58,7 @@ h1, h2 {
 /* figures */
 .figtable {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   justify-content: flex-start;
 }
