@@ -5,12 +5,12 @@ body {
   background-color: #121212;
   
   font-size: 16px;
-  font-family: "Space Grotesk", monospace;
+  font-family: "Space Grotesk", "Inter", monospace;
   color: #e5e7eb;
 }
 
 h1, h2 {
-  font-family: "Space Mono", monospace;
+  font-family: "Space Mono", "Inter", monospace;
 }
 
 /* sections */
